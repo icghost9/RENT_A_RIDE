@@ -1,0 +1,39 @@
+{
+  "name": "rent-car-india",
+  "version": "1.0.0",
+  "description": "Car Rental Website for India with INR pricing - Optimized for CodeSandbox",
+  "main": "index.html",
+  "scripts": {
+    "start": "parcel index.html --open",
+    "build": "parcel build index.html --dist-dir dist --public-url ./"
+  },
+  "keywords": [
+    "car-rental", 
+    "india", 
+    "website", 
+    "rental-cars",
+    "frontend",
+    "vanilla-js",
+    "responsive",
+    "codesandbox"
+  ],
+  "author": "RentCarIndia",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "parcel": "^2.9.0"
+  },
+  "browserslist": [
+    "> 0.2%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/user/rent-car-india"
+  },
+  "homepage": "https://rent-car-india.netlify.app",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
